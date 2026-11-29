@@ -324,4 +324,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/The-AarushiSingh/LeetcodeCpp/tree/master/3411-maximum-subarray-with-equal-products) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/The-AarushiSingh/LeetcodeCpp/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/The-AarushiSingh/LeetcodeCpp/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
